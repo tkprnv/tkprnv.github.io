@@ -377,6 +377,12 @@ p {
   margin-top: 0;
 }
 
+.publication-note {
+  color: var(--muted);
+  font-size: 14px;
+  margin: -8px 0 24px;
+}
+
 .publication p {
   margin-bottom: 8px;
 }
